@@ -1,3 +1,4 @@
+🔗 Live Demo: https://expense-tracker-rho-kohl.vercel.app/
 # 💸 Expense Tracker App
 
 A clean and responsive **Expense Tracker web application** built using **HTML, CSS, and Vanilla JavaScript**.  
